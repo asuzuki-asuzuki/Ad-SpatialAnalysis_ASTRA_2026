@@ -25,15 +25,15 @@ For conducting analyses, it usually takes short time but sometimes it takes seve
 - [niche_merge.R](./niche_merge.R): niche analysis for each sample and merge all the niche matrices.
 
 ### Analysis of epithelial cells (tumor cells and alveolar epithelial cells)
-- [Xenium_Seurat_sub_epithelial_sketch.R](./Xenium_Seurat_sub_sketch.R): basic analysis of epithelial sub-clusters by Seurat.
-- [Xenium_Seurat_sub_epithelial_sketch_FindMarkers.R](./Xenium_Seurat_sub_sketch_FindMarkers.R): extraction of DEGs in each cluster using the sketch data.
-- [Xenium_Seurat_sub_epithelial_sketch_ProjectData.R](./Xenium_Seurat_sub_sketch_ProjectData_subannotation.R): projection full merged data to the sketch data.
-- [Xenium_Seurat_sub_epithelial_sketch_ProjectData_subannotation.R](./Xenium_Seurat_sub_sketch_ProjectData_subannotation.R): set cell subtype annotation in each cluster.
+- [Xenium_Seurat_sub_epithelial_sketch.R](./Xenium_Seurat_sub_epithelial_sketch.R): basic analysis of epithelial sub-clusters by Seurat.
+- [Xenium_Seurat_sub_epithelial_sketch_FindMarkers.R](./Xenium_Seurat_sub_epithelial_sketch_FindMarkers.R): extraction of DEGs in each cluster using the sketch data.
+- [Xenium_Seurat_sub_epithelial_sketch_ProjectData.R](./Xenium_Seurat_sub_epithelial_sketch_ProjectData_subannotation.R): projection full merged data to the sketch data.
+- [Xenium_Seurat_sub_epithelial_sketch_ProjectData_subannotation.R](./Xenium_Seurat_sub_epithelial_sketch_ProjectData_subannotation.R): set cell subtype annotation in each cluster.
 
 ### Trajectory analysis of epithelial cells (tumor cells and alveolar epithelial cells)
-- [Monocle3_1.R](./Monocle3_1.R): consrtucting trajectories by Monocle 3.
-- [Monocle3_2.R](./Monocle3_2.R): calculating pseudotime and generating plots.
-- [Monocle3_3.R](./Monocle3_3.R): generating plots.
+- [Monocle3_epithelial_1.R](./Monocle3_epithelial_1.R): consrtucting trajectories by Monocle 3.
+- [Monocle3_epithelial_2.R](./Monocle3_epithelial_2.R): calculating pseudotime and generating plots.
+- [Monocle3_epithelial_3.R](./Monocle3_epithelial_3.R): generating plots.
 
 
 
