@@ -4,11 +4,11 @@ library(ggplot2)
 set.seed(1234)
 packageVersion("Seurat")
 
-lung_32 <- readRDS("../TSU-32_FFPE/lung_xenium.rds")
-lung_33 <- readRDS("../TSU-33_FFPE/lung_xenium.rds")
-lung_42 <- readRDS("../TSU-42_FFPE/lung_xenium.rds")
-lung_43 <- readRDS("../TSU-43_FFPE/lung_xenium.rds")
-lung_44 <- readRDS("../TSU-44_FFPE/lung_xenium.rds")
+lung_32 <- readRDS("TSU-32_FFPE/lung_xenium.rds")
+lung_33 <- readRDS("TSU-33_FFPE/lung_xenium.rds")
+lung_42 <- readRDS("TSU-42_FFPE/lung_xenium.rds")
+lung_43 <- readRDS("TSU-43_FFPE/lung_xenium.rds")
+lung_44 <- readRDS("TSU-44_FFPE/lung_xenium.rds")
 
 lung_32$original <- "TSU-32"
 lung_33$original <- "TSU-33"
