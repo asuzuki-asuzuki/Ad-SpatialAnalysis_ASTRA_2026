@@ -21,7 +21,7 @@ For conducting analyses, it usually takes short time but sometimes it takes seve
 - [Xenium_Seurat_merge_sketch_ProjectData_annotation.R](./Xenium_Seurat_merge_sketch_ProjectData_annotation.R): set cell type annotation in each cluster.
 
 ### Cellular niche analysis
-<I>Preproceccing and niche analysis for each sample and merging all the niche matrices</I><br>
+<I>Preproceccing, niche analysis for each sample, and merging all the niche matrices</I><br>
 - [niche_merge.R](./niche_merge.R): niche analysis for each sample and merge all the niche matrices.
 
 ### Analysis of epithelial cells (tumor cells and alveolar epithelial cells)
