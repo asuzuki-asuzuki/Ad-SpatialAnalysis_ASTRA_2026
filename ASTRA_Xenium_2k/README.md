@@ -22,3 +22,7 @@ For conducting analyses, it usually takes short time but sometimes it takes seve
 - [Xenium2k_Seurat_sub_epithelial_sketch_ProjectData.R](./Xenium2k_Seurat_sub_epithelial_sketch_ProjectData_subannotation.R): projection full merged data to the sketch data.
 - [Xenium2k_Seurat_sub_epithelial_sketch_ProjectData_subannotation.R](./Xenium2k_Seurat_sub_epithelial_sketch_ProjectData_subannotation.R): set cell subtype annotation in each cluster.
 - [marker_class_Xenium2k.R](./marker_class_Xenium2k.R): classifying epithelial cell types (tumor cells and alveolar epithelial cells) considering marker genes (SFTPC, SFTPB, SCGB3A2, SCGB1A1).
+
+### Trajectory analysis of epithelial cells (tumor cells and alveolar epithelial cells)
+- [Monocle3_epithelial_Xenium2k_1.R](./Monocle3_epithelial_1.R): constructing trajectories by Monocle 3.
+- [Monocle3_epithelial_Xenium2k_2.R](./Monocle3_epithelial_2.R): calculating pseudotime and generating plots.
