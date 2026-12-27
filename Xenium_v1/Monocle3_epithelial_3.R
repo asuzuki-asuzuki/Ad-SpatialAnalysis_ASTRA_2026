@@ -19,7 +19,7 @@ cds <- order_cells(cds, root_pr_nodes="Y_14")
 P <- cds@principal_graph_aux$UMAP$pseudotime
 
 # re-loading Seurat object
-lung <- readRDS("lung_sub_sketch_ProjectData_subannotation.rds")
+lung <- readRDS("lung_sub_epithelial_sketch_ProjectData_subannotation.rds")
 DefaultAssay(lung) <- "sketch"
 
 # set pseudotime to Seurat object metadata
